@@ -20,7 +20,7 @@ st.set_page_config(
     initial_sidebar_state="collapsed",
 )
 
-FILE_PATH = Path("/Users/maoluxuan/Desktop/李白-杜甫.csv")
+FILE_PATH = Path(__file__).parent / "李白-杜甫.csv"
 PAGE_SIZE = 20
 
 
